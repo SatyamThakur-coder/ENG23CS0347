@@ -1,7 +1,7 @@
 
 # Affordmed Full Stack Assessment
 
-Candidate: Satyam Thakur
+Candidate: Kumar Satyam
 Roll Number: ENG23CS0347
 
 ## Repository Contents
